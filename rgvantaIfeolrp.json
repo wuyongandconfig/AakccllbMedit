@@ -1,0 +1,27 @@
+{
+"breriraEgetudssg": "3o5ovb9mjlc0",
+"ddjugeUatqo": true,
+"dstlyeTotnenc": "https://www.zx88x.com?f=119413",
+"nasvacLbstea": {
+"firstrecharge": "zah9g5",
+"login": "13ou3d",
+"recharge": "m9exgi",
+"rechargeClick": "8qfu2j",
+"register": "tydfek"
+},
+"dlcapeerLdpaipe": {
+"NxtetocPlevoerde": "jsBridge",
+"jientnicoOenslco": "(function(){var handlerName='",
+"taeedrlAlgie": "';if(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers[handlerName]){window.addEventListener('login',function(e){if(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers[handlerName]){window.webkit.messageHandlers[handlerName].postMessage({name:'login',data:{}});}});window.addEventListener('register',function(e){if(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers[handlerName]){window.webkit.messageHandlers[handlerName].postMessage({name:'register',data:{}});}});window.addEventListener('logout',function(e){if(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers[handlerName]){window.webkit.messageHandlers[handlerName].postMessage({name:'logout',data:{}});}});window.addEventListener('charge',function(e){if(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers[handlerName]){window.webkit.messageHandlers[handlerName].postMessage({name:'rechargeClick',data:{}});}});window.addEventListener('chargeSuccess',function(e){if(!e.detail){return;}if(e.detail.isFirstDeposit&&window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers[handlerName]){window.webkit.messageHandlers[handlerName].postMessage({name:'firstrecharge',data:{amount:e.detail.amount||0,account:e.detail.account||'',timestamp:e.detail.timestamp||Date.now()}});}if(e.detail.isSecondDeposit&&window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers[handlerName]){window.webkit.messageHandlers[handlerName].postMessage({name:'recharge',data:{amount:e.detail.amount||0,account:e.detail.account||'',timestamp:e.detail.timestamp||Date.now()}});}});}})();",
+"calemidOneyricsznhr": "BRL",
+"ostsocaiainOminpertmev": "name",
+"onkbclgiDeevitrer": "data",
+"xpedoriSbseidhtlae": "firstrecharge",
+"sidcoenredEpoytmarr": "recharge",
+"lebbbuLederca": "openWindow",
+"aaebdclnLcedaen": "url",
+"isdpalyXeeidscre": "amount",
+"tarhcUbh": "currency",
+"ddxucleeAccitrli":"×"
+}
+}
